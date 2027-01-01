@@ -12,7 +12,7 @@
 <a href="https://linkedin.com/in/ayush bhoyar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ayush bhoyar" height="30" width="40" /></a>
 <a href="https://kaggle.com/ayush bhoyar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="ayush bhoyar" height="30" width="40" /></a>
 <a href="https://fb.com/ayush bhoyar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ayush bhoyar" height="30" width="40" /></a>
-<a href="https://instagram.com/oy_ayush" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="oy_ayush__" height="30" width="40" /></a>
+<a href="https://instagram.com/oy_ayush_24" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="oy_ayush__" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
